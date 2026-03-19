@@ -5,7 +5,9 @@
       "Bash(open /root/my-todo/index.html)",
       "Bash(find /root/my-todo -type f -name *.py -o -name *.html -o -name *.css -o -name *.js -o -name *.json)",
       "Bash(npm install:*)",
-      "Bash(npm run:*)"
+      "Bash(npm run:*)",
+      "Bash(git commit:*)",
+      "Bash(git add:*)"
     ]
   }
 }
